@@ -119,7 +119,7 @@ Follow these steps to run EcoLens locally.
 
 | Home Screen | Scanning | Analysis Result | Impact View |
 |:---:|:---:|:---:|:---:|
-| <img src="assets/screenshots/home.png" width="200"/> | <img src="assets/screenshots/scan.png" width="200"/> | <img src="assets/screenshots/result.png" width="200"/> | <img src="assets/screenshots/impact.png" width="200"/> |
+| <img src="assets/home.png" width="200"/> | <img src="assets/scanning.png" width="200"/> | <img src="assets/analysis_result.png" width="200"/> | <img src="assets/impact.png" width="200"/> |
 
 *(Note: Please upload screenshots to an `assets/screenshots` folder in your repo to make these visible)*
 
